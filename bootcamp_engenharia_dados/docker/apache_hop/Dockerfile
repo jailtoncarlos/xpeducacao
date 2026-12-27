@@ -32,5 +32,5 @@ USER ${USER_ID}
 
 ENTRYPOINT ["/entrypoint.sh"]
 
-# O comando padrão será sobrescrito pelo docker-compose.yml
+# O comando padrão será sobrescrito pelo docker-compose.yaml
 CMD ["/bin/sh"]
