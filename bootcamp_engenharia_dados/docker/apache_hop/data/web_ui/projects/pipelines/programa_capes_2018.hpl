@@ -1154,62 +1154,6 @@
         <collator_strength>0</collator_strength>
         <presorted>N</presorted>
       </field>
-      <field>
-        <name>NM_PROGRAMA_IES</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-      <field>
-        <name>SG_ENTIDADE_ENSINO</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-      <field>
-        <name>NM_ENTIDADE_ENSINO</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-      <field>
-        <name>NM_REGIAO</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-      <field>
-        <name>SG_UF_PROGRAMA</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-      <field>
-        <name>NM_MUNICIPIO_PROGRAMA_IES</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-      <field>
-        <name>NM_MODALIDADE_PROGRAMA</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
     </fields>
     <attributes/>
     <GUI>
@@ -2135,59 +2079,6 @@
     </GUI>
   </transform>
   <transform>
-    <name>Unique rows</name>
-    <type>Unique</type>
-    <description/>
-    <distribute>Y</distribute>
-    <custom_distribution/>
-    <copies>1</copies>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <count_rows>N</count_rows>
-    <fields>
-      <field>
-        <case_insensitive>N</case_insensitive>
-        <name>CODIGO-IES</name>
-      </field>
-      <field>
-        <case_insensitive>N</case_insensitive>
-        <name>NM_PROGRAMA_IES</name>
-      </field>
-      <field>
-        <case_insensitive>N</case_insensitive>
-        <name>SG_ENTIDADE_ENSINO</name>
-      </field>
-      <field>
-        <case_insensitive>N</case_insensitive>
-        <name>NM_ENTIDADE_ENSINO</name>
-      </field>
-      <field>
-        <case_insensitive>N</case_insensitive>
-        <name>NM_REGIAO</name>
-      </field>
-      <field>
-        <case_insensitive>N</case_insensitive>
-        <name>SG_UF_PROGRAMA</name>
-      </field>
-      <field>
-        <case_insensitive>N</case_insensitive>
-        <name>NM_MUNICIPIO_PROGRAMA_IES</name>
-      </field>
-      <field>
-        <case_insensitive>N</case_insensitive>
-        <name>NM_MODALIDADE_PROGRAMA</name>
-      </field>
-    </fields>
-    <reject_duplicate_row>N</reject_duplicate_row>
-    <attributes/>
-    <GUI>
-      <xloc>624</xloc>
-      <yloc>240</yloc>
-    </GUI>
-  </transform>
-  <transform>
     <name>Text file output - Resultado 2</name>
     <type>TextFileOutput</type>
     <description/>
@@ -2242,6 +2133,18 @@
         <precision>-1</precision>
       </field>
       <field>
+        <name>AN_BASE</name>
+        <type>Integer</type>
+        <format>#</format>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>both</trim_type>
+        <length>-1</length>
+        <precision>0</precision>
+      </field>
+      <field>
         <name>NM_PROGRAMA_IES</name>
         <type>String</type>
         <format/>
@@ -2276,18 +2179,6 @@
         <trim_type>both</trim_type>
         <length>-1</length>
         <precision>-1</precision>
-      </field>
-      <field>
-        <name>AN_BASE</name>
-        <type>Integer</type>
-        <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>both</trim_type>
-        <length>-1</length>
-        <precision>0</precision>
       </field>
       <field>
         <name>ID_ADD_PRODUCAO_INTELECTUAL</name>
@@ -2882,6 +2773,59 @@
     <GUI>
       <xloc>624</xloc>
       <yloc>336</yloc>
+    </GUI>
+  </transform>
+  <transform>
+    <name>Unique rows</name>
+    <type>Unique</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <count_rows>N</count_rows>
+    <fields>
+      <field>
+        <case_insensitive>N</case_insensitive>
+        <name>CODIGO-IES</name>
+      </field>
+      <field>
+        <case_insensitive>N</case_insensitive>
+        <name>NM_PROGRAMA_IES</name>
+      </field>
+      <field>
+        <case_insensitive>N</case_insensitive>
+        <name>SG_ENTIDADE_ENSINO</name>
+      </field>
+      <field>
+        <case_insensitive>N</case_insensitive>
+        <name>NM_ENTIDADE_ENSINO</name>
+      </field>
+      <field>
+        <case_insensitive>N</case_insensitive>
+        <name>NM_REGIAO</name>
+      </field>
+      <field>
+        <case_insensitive>N</case_insensitive>
+        <name>SG_UF_PROGRAMA</name>
+      </field>
+      <field>
+        <case_insensitive>N</case_insensitive>
+        <name>NM_MUNICIPIO_PROGRAMA_IES</name>
+      </field>
+      <field>
+        <case_insensitive>N</case_insensitive>
+        <name>NM_MODALIDADE_PROGRAMA</name>
+      </field>
+    </fields>
+    <reject_duplicate_row>N</reject_duplicate_row>
+    <attributes/>
+    <GUI>
+      <xloc>624</xloc>
+      <yloc>240</yloc>
     </GUI>
   </transform>
   <transform_error_handling>
